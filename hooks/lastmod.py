@@ -10,11 +10,11 @@ import subprocess
 
 
 def _git(root, *args):
-    out = subprocess.run(["git", *args], cwd=root, capture_output=True, text=True)
+    out = subprocess.run(["git", *args], cwd=root, capture_output=True, text=True, check=False)
     return out.stdout.strip() if out.returncode == 0 else ""
 
 
-@functools.lru_cache(maxsize=None)
+@functools.cache
 def _lastmod(root, path):
     if _git(root, "rev-parse", "--is-shallow-repository") != "false":
         return ""
