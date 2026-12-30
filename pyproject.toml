@@ -16,7 +16,7 @@ license = {file = "LICENSE"}
 keywords = ['async', 'http', 'data', 'collector', 'influxdb', 'nodemcu', 'arduino', 'sensors', 'json']
 dynamic = ["version"]
 name = "async-httpd-data-collector"
-requires-python = ">=3.8"
+requires-python = ">=3.11"
 dependencies = [
   "influxdb-client[async]",
   "aiohttp",
@@ -32,7 +32,9 @@ classifiers = [
   "Intended Audience :: Developers",
   "Topic :: Database",
   "Topic :: Software Development :: Libraries :: Python Modules",
+  "Operating System :: POSIX :: Linux",
   "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
 ]
 
 [project.optional-dependencies]
@@ -50,8 +52,9 @@ docs = [
 
 
 [project.urls]
+Homepage = "https://github.com/straightchlorine/async-httpd-data-collector"
 Documentation = "https://docs.ahttpdc.piotrkrzysztof.dev/"
-Repository = "https://github.com/straightchlorine/async-httpd-data-collector"
+Source = "https://github.com/straightchlorine/async-httpd-data-collector"
 Issues = "https://github.com/straightchlorine/async-httpd-data-collector/issues"
 Author = "https://piotrkrzysztof.dev"
 
