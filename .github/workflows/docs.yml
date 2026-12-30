@@ -22,7 +22,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install mkdocs-material
-        run: pip install mkdocs-material
+        run: pip install 'mkdocs<2' 'mkdocs-material<10'
 
       - name: Build docs
         run: mkdocs build

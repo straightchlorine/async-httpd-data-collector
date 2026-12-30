@@ -1,0 +1,20 @@
+/* Theme colours come from docs/assets/favicon.svg: its tile is the dark background, its mark the accent */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #0f766e;
+  --md-primary-fg-color--light: #0d9488;
+  --md-primary-fg-color--dark: #115e59;
+  --md-accent-fg-color: #0d9488;
+  --md-typeset-a-color: #115e59;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #2dd4bf;
+  --md-primary-fg-color--light: #2dd4bf;
+  --md-primary-fg-color--dark: #115e59;
+  --md-primary-bg-color: #0f1d1b;
+  --md-primary-bg-color--light: #0f1d1bcc;
+  --md-accent-fg-color: #5eead4;
+  --md-typeset-a-color: #2dd4bf;
+  --md-default-bg-color: #0f1d1b;
+  --md-code-bg-color: #172826;
+}

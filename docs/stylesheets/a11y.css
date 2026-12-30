@@ -1,9 +1,6 @@
 .md-typeset a:not(.headerlink):not(.md-button) {
   text-decoration: underline;
 }
-.md-header__topic {
-  color: #fff;
-}
 [data-md-color-scheme="slate"] .md-typeset .highlight .c,
 [data-md-color-scheme="slate"] .md-typeset .highlight .c1,
 [data-md-color-scheme="slate"] .md-typeset .highlight .cm,

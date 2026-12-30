@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- a sampled sensor signal; edges sit on multiples of 4 so it stays sharp at 16px -->
+  <rect width="64" height="64" rx="14" fill="#0F1D1B"/>
+  <path d="M8 36H20V20H32V44H44V28H56" fill="none" stroke="#2DD4BF" stroke-width="8"/>
+</svg>

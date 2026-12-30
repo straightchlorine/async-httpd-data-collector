@@ -18,7 +18,13 @@
     <meta property="og:description" content="{{ og_desc }}">
     <meta property="og:url" content="{{ page.canonical_url }}">
     <meta property="og:site_name" content="{{ config.site_name }}">
-    <meta name="twitter:card" content="summary">
+    {% set og_image = site ~ "assets/og.png" %}
+    <meta property="og:image" content="{{ og_image }}">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="async-httpd-data-collector - NodeMCU sensor readings into InfluxDB">
+    <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -56,8 +62,9 @@
           "name": {{ og_title | tojson }},
           "description": {{ og_desc | tojson }},
           "inLanguage": "en",
-          {%- if page.meta.git_revision_date_localized_raw_iso_date %}
-          "dateModified": {{ page.meta.git_revision_date_localized_raw_iso_date | tojson }},
+          "image": {{ og_image | tojson }},
+          {%- if page.meta.lastmod %}
+          "dateModified": {{ page.meta.lastmod | tojson }},
           {%- endif %}
           "isPartOf": { "@id": {{ (site ~ "#website") | tojson }} },
           "about": { "@id": {{ (config.repo_url ~ "#code") | tojson }} },
